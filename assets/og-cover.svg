@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#fff8ee"/>
+  <circle cx="1020" cy="90" r="220" fill="#87ceeb" opacity=".8"/>
+  <circle cx="120" cy="580" r="210" fill="#ffb4a2" opacity=".55"/>
+  <rect x="80" y="85" width="1040" height="460" rx="58" fill="#ff9f43"/>
+  <text x="140" y="245" font-family="Arial, sans-serif" font-size="92" font-weight="700" fill="#1e293b">RAYSTORE</text>
+  <text x="140" y="345" font-family="Arial, sans-serif" font-size="54" font-weight="700" fill="#1e293b">Main lebih cepat.</text>
+  <text x="140" y="415" font-family="Arial, sans-serif" font-size="54" font-weight="700" fill="#1e293b">Top up tanpa ribet.</text>
+  <path d="M898 180h92c55 0 91 40 106 91l20 66c13 45-43 76-74 43l-26-27H872l-26 27c-31 33-87 2-74-43l20-66c15-51 51-91 106-91Z" fill="#fff" stroke="#1e293b" stroke-width="12"/>
+  <path d="M850 255v58M821 284h58" stroke="#1e293b" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="1035" cy="266" r="9" fill="#1e293b"/><circle cx="1070" cy="307" r="9" fill="#1e293b"/>
+</svg>

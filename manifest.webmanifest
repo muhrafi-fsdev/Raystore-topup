@@ -1,0 +1,9 @@
+{
+  "name": "Raystore Top Up Demo",
+  "short_name": "Raystore",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff8ee",
+  "theme_color": "#ff9f43",
+  "icons": [{ "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
